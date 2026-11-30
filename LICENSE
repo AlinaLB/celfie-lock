@@ -1,21 +1,25 @@
-MIT License
+MIT License (Individuals Only
 
 Copyright (c) 2025 Celfie Lock
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any Individual obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit Individuals to whom the Software is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+    The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+    Individuals Only – No Business Use. The rights granted under this license are limited exclusively to Individuals. For the purposes of this license, an "Individual" means a natural person acting solely on their own behalf for personal, non-commercial purposes, and expressly excludes any corporation, company, limited liability company, partnership, sole proprietorship, non-profit organization, government agency, or any other entity or organization (collectively, "Business"). No Business may obtain, use, copy, modify, merge, publish, distribute, sublicense, or sell the Software, nor may any Business fund, direct, or otherwise benefit from the use of the Software by an Individual on its behalf. Any use of the Software by a Business is expressly prohibited and constitutes a material breach of this license.
+
+    No Circumvention. An Individual may not use the Software as an employee, contractor, agent, or representative of a Business, or in any manner that primarily benefits a Business, without prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Key Changes and Clarifications
+
+    Explicit "Individuals Only" Clause: A new condition (Condition 2) restricts the grant of rights exclusively to natural persons acting for personal, non-commercial purposes. It provides a clear definition of "Individual" and lists the types of entities that qualify as a "Business" and are therefore excluded.
+
+    Prohibition on Business Use: The license now expressly states that no Business may use the software, and that any such use is a material breach. This is modeled on the eligibility restrictions found in community licenses like the Avalonia Community Licence.
+
+    No Workarounds: Condition 3 prevents an Individual from using the software on behalf of, or primarily for the benefit of, a Business, closing a potential loophole.
+
+Important Consideration
+
+Please note that this modified license is no longer an OSI-approved open-source license. The original MIT License permits unrestricted commercial use. By adding an "individuals only" restriction, you are creating a source-available or non-commercial license. This is a common approach for developers who wish to share their work for personal use while retaining the ability to offer separate commercial licensing terms to businesses.
+
