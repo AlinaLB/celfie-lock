@@ -2,7 +2,7 @@
   <img src="logo.png" alt="Celfie Lock Logo" width="320">
 </p>
 
-# Image Protection for Your Online Brand
+<h1 align="center">Image Protection for Your Online Brand</h1>
 
 <p align="center">
   <strong>Protect your images with invisible steganography and visible watermarks</strong>
