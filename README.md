@@ -20,12 +20,12 @@
 
 ## What is Celfie Lock?
 
-Celfie Lock is a Python-based image protection platform that uses **steganography** to hide secret messages, links, and ownership information inside images. Unlike traditional watermarks that can be cropped or removed, Celfie Lock embeds data invisibly within the image pixels themselves.
+Celfie Lock is a Python-based image protection platform that uses **steganography** to hide secret messages, DTC watermarks, links, and ownership information inside images. Unlike traditional watermarks, which can be cropped or removed, Celfie Lock embeds data invisibly within the image pixels.
 
 **Key capabilities:**
 - Hide secret messages inside any image
 - Embed clickable links for attribution or tracking
-- Add visible watermarks with customization options
+- Add visible DTC watermarks with customization options
 - Encrypt hidden data for additional security
 - Verify image authenticity and ownership
 
