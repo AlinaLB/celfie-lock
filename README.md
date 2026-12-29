@@ -1,4 +1,4 @@
-# Celfie Lock - Open Source Image Protection
+# Celfie Lock - Image Protection
 
 <p align="center">
   <img src="logo.png" alt="Celfie Lock Logo" width="200">
@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="HOW-TO-PROTECT-YOUR-PHOTOS.md">How-To Guide</a> •
   <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
   <a href="#usage">Usage</a> •
@@ -20,14 +21,30 @@
 
 ## What is Celfie Lock?
 
-Celfie Lock is a Python-based image protection platform that uses **steganography** to hide secret messages, DTC watermarks, links, and ownership information inside images. Unlike traditional watermarks, which can be cropped or removed, Celfie Lock embeds data invisibly within the image pixels.
+Celfie Lock is a Python-based image protection platform that uses **steganography** to hide secret messages, links, and ownership information inside images. Unlike traditional watermarks that can be cropped or removed, Celfie Lock embeds data invisibly within the image pixels themselves.
 
 **Key capabilities:**
 - Hide secret messages inside any image
 - Embed clickable links for attribution or tracking
-- Add visible DTC watermarks with customization options
+- Add visible watermarks with customization options
 - Encrypt hidden data for additional security
 - Verify image authenticity and ownership
+
+---
+
+## Protect your photos with a chatbot — step-by-step guide
+
+You do not need to be a programmer. The guide walks you through
+protecting a photo before you post it, using a chatbot to run the
+code for you, on Facebook, Instagram, TikTok, X and Snapchat:
+
+**[How to protect your photos](HOW-TO-PROTECT-YOUR-PHOTOS.md)**
+
+Celfie Lock hides a watermark in your still photo before posting.
+It was tested by uploading, downloading back and decoding on all
+five platforms. Free for individual use under an individual
+licence — not for commercial use. Your photo and your password
+stay yours.
 
 ## Features
 
@@ -284,7 +301,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Celfie Lock is free for individual use under an individual licence — not for commercial use. See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
